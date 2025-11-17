@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2-Year Friendship Anniversary</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Main Styles -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: url('us.jpg') center/cover fixed no-repeat;
+            overflow-x: hidden;
+        }
+
+        /* Floating Hearts Animation */
+        .heart {
+            position: fixed;
+            bottom: -10px;
+            font-size: 25px;
+            color: #ff6b81;
+            animation: rise 6s linear infinite;
+            opacity: 0.7;
+        }
+
+        @keyframes rise {
+            0% { transform: translateY(0) scale(1); opacity: 0.8; }
+            100% { transform: translateY(-120vh) scale(1.8); opacity: 0; }
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(255,255,255,0.8);
+            backdrop-filter: blur(5px);
+            border-bottom: 3px dashed #b3541e;
+        }
+
+        header h1 {
+            font-size: 8vw;
+            color: #b3541e;
+            animation: pop 1.5s ease;
+        }
+
+        @keyframes pop {
+            0% { transform: scale(0.6); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* Container */
+        .container {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.85);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 18px;
+            backdrop-filter: blur(3px);
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            animation: slideIn 1.2s ease;
+        }
+
+        @keyframes slideIn {
+            0% { transform: translateY(40px); opacity: 0; }
+            100% { transform: translateY(0); opacity: 1; }
+        }
+
+        .card p {
+            font-size: 4.5vw;
+            line-height: 1.6;
+        }
+
+        /* Links */
+        a {
+            display: inline-block;
+            margin-top: 15px;
+            font-size: 4vw;
+            color: white;
+            background: #2274A5;
+            padding: 12px 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background: #449DD1;
+            transform: scale(1.05);
+        }
+
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            grid-gap: 15px;
+            margin-top: 25px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            transition: transform 0.4s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.08);
+        }
+
+        /* Desktop adjustments */
+        @media (min-width: 768px) {
+            header h1 { font-size: 50px; }
+            .card p { font-size: 24px; }
+            a { font-size: 22px; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Floating hearts (JS will generate them) -->
+    <div id="hearts"></div>
+
+    <header>
+        <h1>HAPPY TWO YEARS ANNIVERSARY CHUDAIL ❤️</h1>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <p>I LOVE YOU MERA BABY BAHUTTTT BAHUTTTT BAHUTTT JYADAAA BACHHAAAAAA...<br><br>
+            Finally we completed 2 years of our friendship my love. We were amazing as friends but we are the BEST as lovers too!!!<br><br>
+            Aise hi hamesha saath rehna... ❤️</p>
+        </div>
+
+        <div class="card">
+            <p>Tu na bahut pyaari, beautiful, sundar aur ekdum pure soul hai... and I can never lose you!<br><br>
+            I promise this whole week I will make you fall in love with me again and again. ❤️</p>
+        </div>
+
+        <div class="card">
+            <p>Baby… I wanna ask you something important…<br><br>
+            Yeh VNS ka gadha, bewakuf, nalayak banda tumse bohot bohot pyaar karta hai…<br><br>
+            <strong>Kya tum mujhse shaadi karogi? 💍</strong><br><br>
+            Bread pakode ki kasam, kabhi saath nahi chhorunga!</p>
+        </div>
+
+        <div class="card">
+            <p style="text-align:center; font-size: 5vw;">I LOVE YOU TO THE END OF THE UNIVERSE AND BACK 💗</p>
+        </div>
+
+        <!-- Image Gallery Section -->
+        <h2 style="text-align:center; color:white; margin-top:30px; text-shadow: 2px 2px 8px black;">Our Memories 📸</h2>
+
+        <div class="gallery">
+            <img src="https://i.pinimg.com/564x/e3/f7/02/e3f7027c9e0db75d27be27fa9982f9a3.jpg" />
+            <img src="https://i.pinimg.com/564x/aa/28/d1/aa28d178cc8ccc764a781982f7a4288b.jpg" />
+            <img src="https://i.pinimg.com/564x/0c/6e/89/0c6e893f5a960ae73ab609e5f0a3d75d.jpg" />
+            <img src="https://i.pinimg.com/564x/3d/5b/23/3d5b23cc1b0b5c61a5ddbae2e343b3bf.jpg" />
+        </div>
+
+        <div style="text-align:center; margin-top:30px;">
+            <a href="https://in.pinterest.com/pin/252412754109537913/">How Beautiful You Are ✨</a>
+            <a href="https://in.pinterest.com/pin/10907224092693315/">First Surprise 💝</a>
+            <a href="https://in.pinterest.com/pin/22518066880268312/">Last Surprise 🎁</a>
+        </div>
+
+    </div>
+
+    <!-- Floating Hearts Script -->
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+            document.body.appendChild(heart);
+
+            setTimeout(() => heart.remove(), 6000);
+        }
+
+        setInterval(createHeart, 500);
+    </script>
+
+</body>
+</html>
